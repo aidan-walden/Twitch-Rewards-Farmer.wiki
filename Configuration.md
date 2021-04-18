@@ -1,5 +1,5 @@
 # Types of config files
-In Twitch Rewards Farmer, there are two types of config files. The first is your normal ```config.json``` file, and the second is a file called ```fallback.json```. ```fallback.json``` contains a list of streamers that Twitch Rewards Farmer should watch instead if no streamer with drops is found. This behavior is not enabled by default. Both of these files can be found in the config folder, which itself is in the same folder as ```index.js```.
+In Twitch Rewards Farmer, there are two config files. The first is ```config.json```, and the second is ```fallback.json```. ```fallback.json``` contains a list of streamers that Twitch Rewards Farmer should watch instead if no streamer with drops is found. This behavior is not enabled by default. Both of these files can be found in the config folder, which itself is in the same folder as ```index.js```.
 
 # config.json Attributes
 | Attribute                   | Value Type | Purpose |
