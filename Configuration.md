@@ -18,4 +18,4 @@ In Twitch Rewards Farmer, there are two config files. The first is ```config.jso
 | twitch["game"]              | Number     | The game ID that TRF should look for drops in                                                       |
 
 # fallback.json Configuration
-```fallback.json``` consists only of a single array. This array should only contain strings, and should list the usernames of streamers you would like to fall back onto in the case that no valid streamrs are live, and you have ```app["fallback"]``` enabled in ```config.json```. Usernames are case insensitive.
+```fallback.json``` consists only of a single array. This array should only contain strings, and should list the usernames of streamers you would like to fall back onto in the case that no valid streamers are live, and you have ```app["fallback"]``` enabled in ```config.json```. Usernames are case insensitive.
